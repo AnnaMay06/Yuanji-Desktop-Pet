@@ -4,7 +4,7 @@
 
 一席就够了。袁基可以趴在任务栏上看你写作业，小蛇嘛……它会自己找个角落，戴着小冠探出头来。
 
-**[⬇️ 下载双宠版 · Windows x64](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/download/v0.1.1/Yuanji-v0.1.1-Windows-x64.zip)**　｜　[v0.1.1 版本说明](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/latest)　｜　[反馈问题](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/issues)
+**[⬇️ 下载双宠版 · Windows x64](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/download/v0.1.2/Yuanji-v0.1.2-Windows-x64.zip)**　｜　[v0.1.2 版本说明](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/latest)　｜　[反馈问题](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/issues)
 
 压缩包约 88.5 MiB，解压即用。日常互动支持离线使用，无需配置 API 密钥。
 
@@ -19,6 +19,8 @@
 想把他们接回来？抓住探出头的袁基，拖回桌面中央。他会重新站好，小蛇也会盘起来。
 
 ## 🍵 今天想让袁基做点什么？
+
+靠边时单击袁基可播放互动动画，双击可打开聊天。动画播放时探身形象暂时隐藏，播完后恢复原来的靠边姿势。
 
 单击袁基，听听他想说什么。想自己点动作，就**右键袁基 → 动作**。
 
@@ -46,7 +48,7 @@
 
 ## 🪟 第一次见面，从这里开始
 
-1. 点击页首的 **下载双宠版**。如果从 Releases 进入，请在 **Assets** 下选 `Yuanji-v0.1.1-Windows-x64.zip`。标着 `Source code` 的压缩包只含项目页文件。
+1. 点击页首的 **下载双宠版**。如果从 Releases 进入，请在 **Assets** 下选 `Yuanji-v0.1.2-Windows-x64.zip`。标着 `Source code` 的压缩包只含项目页文件。
 2. 右键 ZIP，选择「全部解压」。如果旧版还在运行，先从托盘菜单选择 **Quit**。
 3. 打开解压后的文件夹，双击 **Yuanji.exe**。试着把袁基拖到任务栏边，等小蛇一起探头。
 
