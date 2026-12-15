@@ -4,9 +4,9 @@
 
 一席就够了。袁基可以趴在任务栏上看你写作业，小蛇嘛……它会自己找个角落，戴着小冠探出头来。
 
-**[⬇️ 下载双宠版 · Windows x64](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/download/v0.1.0/Yuanji-v0.1.0-Windows-x64.zip)**　｜　[v0.1.0 版本说明](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/latest)　｜　[反馈问题](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/issues)
+**[⬇️ 下载双宠版 · Windows x64](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/download/v0.1.1/Yuanji-v0.1.1-Windows-x64.zip)**　｜　[v0.1.1 版本说明](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/latest)　｜　[反馈问题](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/issues)
 
-压缩包约 88.3 MiB，解压即用。日常互动支持离线使用，无需配置 API 密钥。
+压缩包约 88.5 MiB，解压即用。日常互动支持离线使用，无需配置 API 密钥。
 
 ## 👀 同样是靠边，怎么还有四种姿势？
 
@@ -46,7 +46,7 @@
 
 ## 🪟 第一次见面，从这里开始
 
-1. 点击页首的 **下载双宠版**。如果从 Releases 进入，请在 **Assets** 下选 `Yuanji-v0.1.0-Windows-x64.zip`。标着 `Source code` 的压缩包只含项目页文件。
+1. 点击页首的 **下载双宠版**。如果从 Releases 进入，请在 **Assets** 下选 `Yuanji-v0.1.1-Windows-x64.zip`。标着 `Source code` 的压缩包只含项目页文件。
 2. 右键 ZIP，选择「全部解压」。如果旧版还在运行，先从托盘菜单选择 **Quit**。
 3. 打开解压后的文件夹，双击 **Yuanji.exe**。试着把袁基拖到任务栏边，等小蛇一起探头。
 
