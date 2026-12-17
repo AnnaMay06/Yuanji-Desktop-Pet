@@ -1,5 +1,7 @@
 # 袁基桌宠 · 双宠版 🐍
 
+[![Stars](https://img.shields.io/github/stars/AnnaMay06/Yuanji-Desktop-Pet)](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/stargazers) [![Downloads](https://img.shields.io/github/downloads/AnnaMay06/Yuanji-Desktop-Pet/total)](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases) [![Version](https://img.shields.io/github/v/release/AnnaMay06/Yuanji-Desktop-Pet)](https://github.com/AnnaMay06/Yuanji-Desktop-Pet/releases/latest)
+
 殿下，今日的桌面上，可还留有一席之地？
 
 一席就够了。袁基可以趴在任务栏上看你写作业，小蛇嘛……它会自己找个角落，戴着小冠探出头来。
